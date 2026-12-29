@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People - Family History Archive</title>
+<link rel="icon" type="image/svg+xml" href="assets/symbols/page-home.svg">
+<noscript><style>.fbar[data-reserve] { display: none; }</style></noscript>
+
+
+
+<link rel="stylesheet" href="./assets/styles.css">
+<link rel="stylesheet" href="./assets/custom.css">
+<!-- fha:css root="." --><!-- /fha:css -->
+
+</head><body class="page page-people">
+<a class="skip-link" href="#main">Skip to the page</a>
+
+<header class="site-header"><a class="home-link" href="./index.html">Family History Archive</a>
+  <nav class="site-nav" aria-label="Primary">
+    <!-- fha:menu root="." current="people" --><a href="./index.html">Home</a>
+    <a href="./people.html" aria-current="page">People</a>
+    <a href="./places.html">Places</a>
+    <a href="./sources.html">Sources</a>
+    <a href="./charts.html">Charts</a><!-- /fha:menu -->
+  </nav>
+  <form class="site-search" action="./search.html" method="get" role="search" data-root=".">
+    <label for="site-q" class="visually-hidden">Search this site</label>
+    <input id="site-q" name="q" type="search" placeholder="Find a name, place or record" autocomplete="off">
+    <button type="submit" class="visually-hidden" tabindex="-1">Search</button>
+  </form>
+</header>
+<main id="main" tabindex="-1">
+<nav class="crumbs" aria-label="Where this is"><a href="index.html">Home</a></nav>
+<article class="index-page index-people" data-index="people" data-noun-one="person" data-noun="people"
+         data-empty-text="Nobody here has a name like that. Try fewer letters, or just the family name.">
+  <h1 class="has-symbol"><img class="page-symbol" src="assets/symbols/page-person.svg" width="37" height="42" alt="" aria-hidden="true">People</h1>
+  <p class="index-lede">Find someone by name, or open a family name to see everyone who carried it.</p>
+  <p class="index-actions"><a class="ctl" href="charts.html"><svg class="icon icon-chart" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5H7V11.5H2.5ZM13 3.5H17.5V6.5H13ZM13 13.5H17.5V16.5H13ZM7 10H10M10 5V15M10 5H13M10 15H13"/></svg>Charts</a><a class="ctl" href="related.html"><svg class="icon icon-swap" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7H15.5M12.5 4L15.5 7L12.5 10M16 13H4.5M7.5 10L4.5 13L7.5 16"/></svg>How are two people related?</a>
+  </p>
+  
+  <div class="fbar" role="group" aria-label="Find a person by name" data-fbar data-index-tools data-reserve data-wake data-display="open">
+  <div class="fbar-main">
+    <div class="fbar-more" id="fbar-more" inert><div class="fbar-ctls">
+    <span class="people-sort" data-people-sort hidden>
+      <label class="ctl ctl-select"><svg class="icon icon-sort" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 16V4M3.5 7L6.5 4L9.5 7M13.5 4V16M10.5 13L13.5 16L16.5 13"/></svg><span class="visually-hidden">Order</span><select data-select="sort"><option value="best">Best match</option><option value="born">Year of birth</option></select><svg class="icon icon-down" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7.5L10 12.5L15 7.5"/></svg></label>
+    </span></div>
+      <button type="button" class="ctl fbar-done" data-fbar-done>Show the list</button>
+    </div>
+    <div class="fbar-find"><span class="ctl ctl-search"><svg class="icon icon-research" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 8.5A5 5 0 1 1 3.5 8.5A5 5 0 1 1 13.5 8.5ZM12.2 12.2L16.5 16.5"/></svg><label for="index-q" class="visually-hidden">Find a person by name</label><input id="index-q" type="search" data-index-q placeholder="Search 18 people by name" data-short-placeholder="Search by name" autocomplete="off"></span>
+      <button type="button" class="ctl fbar-toggle" aria-expanded="false" aria-controls="fbar-more" data-fbar-toggle inert><svg class="icon icon-filter" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4H17L11.5 10.5V16L8.5 14.5V10.5Z"/></svg>Filters<span class="fbar-set" data-fbar-set></span></button>
+    </div>
+  </div>
+  <div class="fbar-foot">
+    <span class="fbar-count" data-index-count aria-live="polite">18 people in 7 family names</span>
+    <button type="button" class="ctl fbar-clear" data-index-clear hidden><svg class="icon icon-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5L15 15M15 5L5 15"/></svg>Clear filters</button>
+  </div>
+</div>
+  <div class="index-results" data-index-results hidden>
+    <ul class="prows" data-index-list></ul>
+    <button type="button" class="ctl list-more" data-index-more data-step="50" hidden>Show 50 more</button>
+  </div>
+  
+  <div class="index-browse" data-index-browse>
+  
+    <p class="index-az" aria-label="Family names by first letter"><span>A</span> <a href="#letter-b">B</a> <span>C</span> <span>D</span> <span>E</span> <span>F</span> <span>G</span> <span>H</span> <span>I</span> <a href="#letter-j">J</a> <span>K</span> <span>L</span> <a href="#letter-m">M</a> <span>N</span> <span>O</span> <span>P</span> <span>Q</span> <a href="#letter-r">R</a> <span>S</span> <span>T</span> <span>U</span> <span>V</span> <span>W</span> <span>X</span> <span>Y</span> <span>Z</span></p>
+    
+    <h2 id="letter-b" class="index-letter">B</h2>
+    <ul class="sgroups">
+      
+      <li class="sgroup" id="name-bearman" data-slug="bearman" data-count="1">
+        <p class="sgroup-head"><a class="sgroup-name" href="surnames/bearman.html">Bearman</a><span class="sgroup-n">1 person</span></p>
+        <ul class="sgroup-paper print-only"><li>Sophia Bearman</li>
+        </ul>
+      </li>
+      
+    </ul>
+    
+    <h2 id="letter-j" class="index-letter">J</h2>
+    <ul class="sgroups">
+      
+      <li class="sgroup" id="name-jacobs-maerowitz" data-slug="jacobs-maerowitz" data-count="1">
+        <p class="sgroup-head"><a class="sgroup-name" href="surnames/jacobs-maerowitz.html">Jacobs-Maerowitz</a><span class="sgroup-n">1 person</span></p>
+        <ul class="sgroup-paper print-only"><li>Fanny Jacobs-Maerowitz</li>
+        </ul>
+      </li>
+      
+    </ul>
+    
+    <h2 id="letter-m" class="index-letter">M</h2>
+    <ul class="sgroups">
+      
+      <li class="sgroup" id="name-mirrowitz" data-slug="mirrowitz" data-count="2">
+        <p class="sgroup-head"><a class="sgroup-name" href="surnames/mirrowitz.html">Mirrowitz</a><span class="sgroup-n">2 people</span></p>
+        <ul class="sgroup-paper print-only"><li>Jacob Mirrowitz</li><li>Jane Mirrowitz</li>
+        </ul>
+      </li>
+      
+      <li class="sgroup" id="name-murovitch" data-slug="murovitch" data-count="2">
+        <p class="sgroup-head"><a class="sgroup-name" href="surnames/murovitch.html">Murovitch</a><span class="sgroup-n">2 people</span></p>
+        <ul class="sgroup-paper print-only"><li>Lewis Murovitch</li><li>Rose Murovitch</li>
+        </ul>
+      </li>
+      
+      <li class="sgroup" id="name-murray" data-slug="murray" data-count="5">
+        <p class="sgroup-head"><a class="sgroup-name" href="surnames/murray.html">Murray</a><span class="sgroup-n">5 people</span></p>
+        <ul class="sgroup-paper print-only"><li>Benjamin Murray</li><li>Charles Murray</li><li>Davis Murray</li><li>Helen Murray</li><li>John Murray</li>
+        </ul>
+      </li>
+      
+    </ul>
+    
+    <h2 id="letter-r" class="index-letter">R</h2>
+    <ul class="sgroups">
+      
+      <li class="sgroup" id="name-rose" data-slug="rose" data-count="1">
+        <p class="sgroup-head"><a class="sgroup-name" href="surnames/rose.html">Rose</a><span class="sgroup-n">1 person</span></p>
+        <ul class="sgroup-paper print-only"><li>Harold Norman Rose</li>
+        </ul>
+      </li>
+      
+      <li class="sgroup is-open" id="name-rosenberg" data-slug="rosenberg" data-count="6">
+        <p class="sgroup-head"><a class="sgroup-name" href="surnames/rosenberg.html">Rosenberg</a><span class="sgroup-n">6 people</span></p>
+        <div class="sgroup-body">
+          <ul class="prows">
+            <li class="prow">
+  <span class="prow-face is-drawn" aria-hidden="true"><img src="assets/placeholders/card-female.svg" alt="" width="40" height="40" loading="lazy"></span>
+  <span class="prow-main"><a href="persons/p-aj59v6ye25.html">Anne Rosenberg</a></span>
+  <span class="prow-years"></span>
+</li>
+            <li class="prow">
+  <span class="prow-face is-drawn" aria-hidden="true"><img src="assets/placeholders/window-female.svg" alt="" width="40" height="40" loading="lazy"></span>
+  <span class="prow-main"><a href="persons/p-13zdh2nzns.html">Lena Rosenberg</a></span>
+  <span class="prow-years"></span>
+</li>
+            <li class="prow">
+  <span class="prow-face is-drawn" aria-hidden="true"><img src="assets/placeholders/window-male.svg" alt="" width="40" height="40" loading="lazy"></span>
+  <span class="prow-main"><a href="persons/p-mnw7y4wje3.html">Marks Rosenberg</a></span>
+  <span class="prow-years"></span>
+</li>
+            <li class="prow">
+  <span class="prow-face is-drawn" aria-hidden="true"><img src="assets/placeholders/window-male.svg" alt="" width="40" height="40" loading="lazy"></span>
+  <span class="prow-main"><a href="persons/p-t1t3e807wb.html">Nathan Rosenberg</a></span>
+  <span class="prow-years"></span>
+</li>
+            <li class="prow">
+  <span class="prow-face is-drawn" aria-hidden="true"><img src="assets/placeholders/map-female.svg" alt="" width="40" height="40" loading="lazy"></span>
+  <span class="prow-main"><a href="persons/p-ag9jgwd2nj.html">Sarah Rosenberg</a></span>
+  <span class="prow-years"></span>
+</li>
+            <li class="prow">
+  <span class="prow-face is-drawn" aria-hidden="true"><img src="assets/placeholders/theatre-female.svg" alt="" width="40" height="40" loading="lazy"></span>
+  <span class="prow-main"><a href="persons/p-fvrcy863vr.html">Tamara Rosenberg</a></span>
+  <span class="prow-years"></span>
+</li>
+          </ul>
+        </div>
+      </li>
+      
+    </ul>
+    
+    
+  
+  </div>
+</article><script type="fha/lazy" data-src="data/search-data.js"></script>
+<script type="fha/lazy" data-src="vendor/fha-index.js"></script>
+
+<div class="print-foot">
+  <p class="print-only">Printed from Family History Archive.</p>
+</div>
+</main>
+<footer class="site-footer">
+
+  <p class="footer-row">
+    <span class="footer-line"></span>
+    <span class="footer-line"> <span class="footer-item"><a href="./discoveries.html">Discoveries</a></span><!-- fha:footer root="." --><!-- /fha:footer --> <span class="footer-item date-notation-link"><a href="./dates.html">How to read the dates</a></span>
+</span> <span class="footer-line"><span class="footer-item footer-note">Living people and private records are left out of this copy.</span></span></p>
+</footer>
+
+<script src="./vendor/fha-fold.js" defer></script>
+<script src="./vendor/fha-site.js" defer></script>
+<script src="./vendor/fha-search.js" defer></script>
+<script src="./vendor/fha-save-chart.js" defer></script>
+</body>
+</html>

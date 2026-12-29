@@ -1,0 +1,20 @@
+/* ============================================================================
+   custom.css — your overrides
+   ----------------------------------------------------------------------------
+   This file is linked *after* styles.css on every generated page, so anything
+   here wins. It ships empty on purpose. To restyle the whole archive, override
+   a few tokens — see the "How to customize" section of design-system.html.
+
+   Example (delete the surrounding comment to try it):
+
+     :root {
+       --page:   #eef1f4;                        // a cooler grey behind the page
+       --accent: #3e4a3a;                        // bottle-green links
+       --font-serif: "Iowan Old Style", Georgia, serif;  // your own heading face
+     }
+     @media (prefers-color-scheme: dark) {
+       html:root { --accent: #9fc29a; }              // the same green, for dark screens
+     }
+
+     h2 { font-weight: 900; }                    // reach past tokens if needed
+   ============================================================================ */
